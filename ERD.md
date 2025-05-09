@@ -1,12 +1,11 @@
 ## Benötigte Tables
-### BENUTZERKONTO
-### KUNDE
+### BENUTZERKONTO <- Account
+### KUNDE <- Benutzer
 * Adressenobjekt
-### INVENTAR
-### ABO
-### ZAHLUNG
-### ARTIKEL (inkl. Merch)
-### BESTELLUNG
-### POKEMON
-### TYPEN
-### ATTACKEN
+### INVENTAR <- Item-Inventory
+### ABO <- Neu
+### ZAHLUNG <- Neu
+### ARTIKEL (inkl. Merch) <- Shop-Items/Shop
+### BESTELLUNG <- Neu
+
+### Alles andere bleibt gleich 
