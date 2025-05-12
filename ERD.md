@@ -71,5 +71,5 @@
 * Sofortueberweisung
 * Kreditkarte
 
-Hinweis: Alles andere bleibt gleich
+Hinweis: Alles andere bleibt gleich <br>
 Hinweis: Hosting über AWS Student
