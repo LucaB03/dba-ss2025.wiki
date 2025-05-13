@@ -13,4 +13,4 @@
 ### Kategorie 3, Extern
 * Benutzerkontoerstellung    ->    Header
 * Spielerprofil erstellen    ->    (Im Spiel) Auf Gameseite
-* Retoure    ->    Retoureformular im Footer
+* Retoure    ->    Retoureformular im Footer/Retouremanager
