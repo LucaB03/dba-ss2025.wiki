@@ -70,9 +70,15 @@
 * Klarna
 * Sofortueberweisung
 * Kreditkarte
+### benutzer_rolle (Enum)
+* standard
+* gs_admin
+* gs_developer
 
 ## Constraints
 * Bestellung entweder Benutzerkonto_FK oder Spielerprofil_fk
+
+***
 
 Hinweis: Alles andere bleibt gleich <br>
 Hinweis: Hosting über Supabase
