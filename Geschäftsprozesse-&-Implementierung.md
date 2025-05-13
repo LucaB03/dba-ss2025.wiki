@@ -11,6 +11,6 @@
 * Spielentwicklungsprozess    ->    Nur beschreiben auf eigener Seite
 
 ### Kategorie 3, Extern
-* Benutzerkontoerstellung    ->    Header
-* Spielerprofil erstellen    ->    (Im Spiel) Auf Gameseite
-* Retoure    ->    Retoureformular im Footer/Retouremanager
+* Benutzerkontoerstellung (Fertig)    ->    Header
+* Spielerprofil erstellen (Fertig)    ->    (Im Spiel) Auf Gameseite
+* Retoure (Fertig)    ->    Retoureformular im Footer/Retouremanager
