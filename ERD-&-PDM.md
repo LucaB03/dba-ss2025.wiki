@@ -71,5 +71,8 @@
 * Sofortueberweisung
 * Kreditkarte
 
+## Constraints
+* Bestellung entweder Benutzerkonto_FK oder Spielerprofil_fk
+
 Hinweis: Alles andere bleibt gleich <br>
-Hinweis: Hosting über AWS Student
+Hinweis: Hosting über Supabase
