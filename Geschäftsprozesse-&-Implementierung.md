@@ -1,6 +1,6 @@
 ## Geschäftsprozesse
 ### Kategorie 1, Monetarisierung
-* Kauf eines Spielitems (mit Ingame Währung)    ->    Im Ingame Teil des Shops wenn Spielerprofil existiert
+* Spielgegenstand kaufen (Fertig)    ->    Im Ingame Teil des Shops wenn Spielerprofil existiert
 * Kauf eines realen Produkts (Order to Cash)    ->    Im "Realen" Teil des Shops als Gast/Eingeloggt
 * Abonnierung einer Premiummitgliedschaft    ->    Auf eigener Seite und in der Benutzerverwaltung der Website
 * Werbungsschaltung    ->    Admin-/Verwaltungsbereich auf Website und Überall ingame
