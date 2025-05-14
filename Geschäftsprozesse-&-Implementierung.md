@@ -6,7 +6,7 @@
 * Werbungsschaltung    ->    Admin-/Verwaltungsbereich auf Website und Überall ingame
 
 ### Kategorie 2, Intern
-* Neue Artikel anlegen    ->    Admin-/Verwaltungsbereich auf Website
+* Neue Artikel anlegen (Fertig)    ->    Admin-/Verwaltungsbereich auf Website
 * Artikelmanagement (Einkauf... Wareneingang...)    ->    Admin-/Verwaltungsbereich auf Website
 * Spielentwicklungsprozess    ->    Nur beschreiben auf eigener Seite
 
