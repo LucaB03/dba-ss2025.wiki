@@ -40,6 +40,12 @@
 * zahlungsmethode - zahlungsmethode
 * betrag - Float
 * datum - Datetime
+### RETOURE
+* retoure_id - Serial
+* retouredatum - Datetime
+* grund - Varchar(128)
+* positionen - bestellungspositionen[]
+* erstattungsbetrag - Float
 
 ## Benutzerdefinierte Datentypen
 ### adresse (JSONB)
