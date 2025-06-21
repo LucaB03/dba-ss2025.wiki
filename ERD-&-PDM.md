@@ -21,7 +21,7 @@
 * (profilbeschreibung) - Varchar(256)
 ### INVENTAR (attributierte N:M Beziehung, ehem. Inventar)
 * inventar_id - Serial
-* anzahl - Short Integer
+° positionen - inventarposition[]
 ### ARTIKEL (ehem. Shop-Items/Shop)
 * artikel_id - Serial
 * bezeichnung - Varchar(128)
