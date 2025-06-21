@@ -21,7 +21,7 @@
 * (profilbeschreibung) - Varchar(256)
 ### INVENTAR (attributierte N:M Beziehung, ehem. Inventar)
 * inventar_id - Serial
-° positionen - inventarposition[]
+* positionen - artikelposition[]
 ### ARTIKEL (ehem. Shop-Items/Shop)
 * artikel_id - Serial
 * bezeichnung - Varchar(128)
@@ -34,7 +34,7 @@
 * bestellung_id - Serial
 * bestelldatum - Datetime
 * status - bestellung_status
-* positionen - bestellungsposition[]
+* positionen - artikelposition[]
 ### ZAHLUNG
 * zahlung_id - Serial
 * zahlungsmethode - zahlungsmethode
@@ -68,7 +68,7 @@
 * verpackt
 * versandt
 * abgeschlossen
-### bestellungsposition (JSONB)
+### artikelposition (JSONB)
 * artikel_id
 * menge
 ### zahlungsmethode (Enum)
