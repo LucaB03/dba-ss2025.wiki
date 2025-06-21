@@ -83,6 +83,7 @@
 
 ## Constraints
 * Bestellung entweder Benutzerkonto_FK oder Spielerprofil_fk
+* Checken ob Foreign Key Arrays auch tatsächlich valide FKs enthalten
 
 ***
 
