@@ -77,7 +77,7 @@
 * Sofortueberweisung
 * Kreditkarte
 ### benutzer_rolle (Enum)
-* standard
+* user
 * gs_admin
 * gs_developer
 
